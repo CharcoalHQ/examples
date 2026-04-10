@@ -1,0 +1,16 @@
+{
+  "name": "charcoal-document-management",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "upload": "tsx upload.ts",
+    "retrieve": "tsx retrieve.ts",
+    "list": "tsx list-namespaces.ts",
+    "delete": "tsx delete.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}

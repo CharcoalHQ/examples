@@ -1,0 +1,72 @@
+[
+  {
+    "id": "getting-started",
+    "title": "Getting Started with the API",
+    "content": "Welcome to the API. To begin, create an account on the dashboard and generate your first API key. Once you have your key, you can make authenticated requests to any endpoint. Check out the quickstart guide for a step-by-step walkthrough.",
+    "category": "onboarding",
+    "author": "Dana Whitfield"
+  },
+  {
+    "id": "authentication",
+    "title": "Authentication and API Keys",
+    "content": "All API requests require a Bearer token in the Authorization header. You can generate and revoke API keys from the dashboard under Settings. Keep your keys secret and never expose them in client-side code.",
+    "category": "security",
+    "author": "Marcus Li"
+  },
+  {
+    "id": "rate-limits",
+    "title": "API Rate Limits",
+    "content": "The API enforces rate limits to ensure fair usage. Free-tier accounts are limited to 100 requests per minute, while paid plans allow up to 5,000 requests per minute. If you exceed the limit, you will receive a 429 status code with a Retry-After header.",
+    "category": "reference",
+    "author": "Dana Whitfield"
+  },
+  {
+    "id": "error-handling",
+    "title": "Error Handling Best Practices",
+    "content": "All error responses include a JSON body with a code and message field. Use the HTTP status code to determine the error category: 4xx for client errors and 5xx for server errors. Implement exponential backoff for retries on transient failures.",
+    "category": "reference",
+    "author": "Priya Nair"
+  },
+  {
+    "id": "webhooks",
+    "title": "Setting Up Webhooks",
+    "content": "Webhooks let you receive real-time notifications when events occur in your account. Configure webhook endpoints in the dashboard and select which event types to subscribe to. Each webhook delivery includes a signature header for verification.",
+    "category": "integrations",
+    "author": "Marcus Li"
+  },
+  {
+    "id": "data-export",
+    "title": "Exporting Your Data",
+    "content": "You can export your data at any time from the dashboard or via the export API endpoint. Exports are generated asynchronously and you will receive a download link once the file is ready. Supported formats include CSV and JSON.",
+    "category": "data",
+    "author": "Priya Nair"
+  },
+  {
+    "id": "team-management",
+    "title": "Managing Your Team",
+    "content": "Invite team members from the dashboard under the Team section. Each member can be assigned a role: Admin, Editor, or Viewer. Admins can manage billing and API keys, Editors can modify resources, and Viewers have read-only access.",
+    "category": "account",
+    "author": "Dana Whitfield"
+  },
+  {
+    "id": "billing",
+    "title": "Billing and Subscriptions",
+    "content": "Manage your subscription from the Billing page in the dashboard. You can upgrade, downgrade, or cancel your plan at any time. Invoices are generated monthly and can be downloaded as PDF from your billing history.",
+    "category": "account",
+    "author": "Marcus Li"
+  },
+  {
+    "id": "integrations",
+    "title": "Third-Party Integrations",
+    "content": "Connect the API with popular tools like Slack, Zapier, and GitHub using our pre-built integrations. Each integration can be configured independently with its own set of permissions. Visit the Integrations page in the dashboard to get started.",
+    "category": "integrations",
+    "author": "Priya Nair"
+  },
+  {
+    "id": "troubleshooting",
+    "title": "Troubleshooting Common Issues",
+    "content": "If you encounter unexpected errors, first check the status page for any ongoing incidents. Verify that your API key is valid and has the required permissions. For persistent issues, contact support with your request ID, which is included in every response header.",
+    "category": "support",
+    "author": "Dana Whitfield"
+  }
+]
