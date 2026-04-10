@@ -1,0 +1,122 @@
+[
+  {
+    "id": "paper-1",
+    "title": "Adaptive Gradient Methods for Sparse Neural Architectures",
+    "abstract": "We introduce a family of adaptive gradient methods tailored to sparse neural architectures that achieve state-of-the-art convergence rates. Our approach dynamically adjusts learning rates per parameter based on activation sparsity patterns. Experiments on large-scale vision and language benchmarks show consistent improvements of 8-12% in wall-clock training time. The method is compatible with existing optimizers and requires no architecture modifications.",
+    "authors": "Elena Vasquez, Tomas Richter, Yuki Tanaka",
+    "year": 2025,
+    "field": "machine learning"
+  },
+  {
+    "id": "paper-2",
+    "title": "Arctic Permafrost Thaw and Methane Feedback Loops Under SSP Scenarios",
+    "abstract": "This study models methane release from thawing Arctic permafrost across four Shared Socioeconomic Pathways. We find that abrupt thaw events could contribute an additional 0.3 degrees Celsius of warming by 2100 under SSP5-8.5. Feedback loops between soil microbial activity and atmospheric methane concentrations are stronger than previously estimated. Our results highlight the urgency of including permafrost dynamics in global climate models.",
+    "authors": "Ingrid Halvorsen, Dmitri Volkov, Sarah Chen",
+    "year": 2024,
+    "field": "climate science"
+  },
+  {
+    "id": "paper-3",
+    "title": "Transformer Architectures for Protein Folding Prediction",
+    "abstract": "We present ProtFold-T, a transformer-based model for predicting tertiary protein structures from amino acid sequences. The model achieves a GDT-TS score of 92.4 on CASP15 targets, surpassing previous methods by a significant margin. We introduce a novel attention mechanism that captures long-range residue interactions more effectively. Training on a curated dataset of 180,000 experimentally resolved structures enables strong generalization to novel protein families.",
+    "authors": "James Okonkwo, Lisa Park, Arjun Mehta",
+    "year": 2025,
+    "field": "machine learning"
+  },
+  {
+    "id": "paper-4",
+    "title": "Fiscal Multipliers in Emerging Economies During Inflationary Periods",
+    "abstract": "We estimate fiscal multipliers across 34 emerging economies during periods of elevated inflation. Our panel VAR analysis reveals that government spending multipliers decline sharply when inflation exceeds 8%, falling from 1.2 to 0.4 on average. Tax cut multipliers remain more stable across inflationary regimes. These findings challenge the assumption that fiscal stimulus is equally effective regardless of the inflationary environment.",
+    "authors": "Maria Gonzalez, Kwame Asante, Priya Sharma",
+    "year": 2024,
+    "field": "economics"
+  },
+  {
+    "id": "paper-5",
+    "title": "CRISPR-Cas13 Therapies for Drug-Resistant Bacterial Infections",
+    "abstract": "We demonstrate the efficacy of CRISPR-Cas13-based antimicrobials against multidrug-resistant Klebsiella pneumoniae in a murine infection model. Programmable RNA-targeting constructs achieved 99.7% bacterial clearance within 48 hours. The treatment showed no detectable off-target effects on commensal gut microbiota. Phase I clinical trial results suggest favorable safety profiles in human subjects with urinary tract infections.",
+    "authors": "Fatima Al-Rashid, Henrik Johansson, Wei Zhang",
+    "year": 2025,
+    "field": "medicine"
+  },
+  {
+    "id": "paper-6",
+    "title": "Ocean Acidification Effects on Coral Calcification Rates in the Indo-Pacific",
+    "abstract": "We present a decade-long study measuring coral calcification rates across 12 reef systems in the Indo-Pacific region. Calcification declined by 15% between 2015 and 2025, strongly correlated with decreasing aragonite saturation states. Species-specific responses varied, with branching corals showing greater sensitivity than massive corals. Our projections indicate that many reef-building species will reach critical calcification thresholds by 2040.",
+    "authors": "Anika Patel, Marco Rossi, Kenji Watanabe",
+    "year": 2025,
+    "field": "climate science"
+  },
+  {
+    "id": "paper-7",
+    "title": "Causal Inference in High-Dimensional Observational Studies Using Double Machine Learning",
+    "abstract": "We extend the double machine learning framework to accommodate ultra-high-dimensional confounders in observational health data. Our method achieves valid confidence intervals even when the number of potential confounders exceeds one million. Simulations confirm nominal coverage rates across a range of data-generating processes. Application to electronic health records reveals previously undetected adverse drug interactions.",
+    "authors": "Roberto Fernandez, Amara Osei, David Kim",
+    "year": 2024,
+    "field": "machine learning"
+  },
+  {
+    "id": "paper-8",
+    "title": "mRNA Vaccine Platforms for Rapid Response to Emerging Zoonotic Viruses",
+    "abstract": "We describe a modular mRNA vaccine platform capable of generating candidate vaccines within 14 days of pathogen sequence availability. The platform incorporates self-amplifying RNA technology and lipid nanoparticle optimization for enhanced immunogenicity. Preclinical studies against three novel paramyxoviruses showed robust neutralizing antibody responses after a single dose. Manufacturing scalability analysis demonstrates capacity for 100 million doses within 90 days of activation.",
+    "authors": "Catherine Dupont, Raj Patel, Olga Novikova",
+    "year": 2025,
+    "field": "medicine"
+  },
+  {
+    "id": "paper-9",
+    "title": "Central Bank Digital Currencies and Monetary Policy Transmission",
+    "abstract": "We build a DSGE model incorporating a retail central bank digital currency to study monetary policy transmission mechanisms. The introduction of CBDC strengthens the interest rate channel but weakens the bank lending channel due to deposit disintermediation. Calibration to the Euro Area suggests that CBDC adoption could reduce the effective lower bound by approximately 50 basis points. We propose design features that mitigate risks to financial stability.",
+    "authors": "Lars Eriksson, Mei Lin, Carlos Mendoza",
+    "year": 2024,
+    "field": "economics"
+  },
+  {
+    "id": "paper-10",
+    "title": "Diffusion Models for High-Resolution Climate Downscaling",
+    "abstract": "We apply score-based diffusion models to statistical downscaling of global climate projections from 100km to 1km resolution. The approach outperforms existing dynamical and statistical methods in reproducing observed precipitation extremes and spatial patterns. Training on reanalysis data from 1980-2020 enables reliable projections under future climate scenarios. Computational cost is three orders of magnitude lower than equivalent dynamical downscaling.",
+    "authors": "Sophie Laurent, Takeshi Yamamoto, Grace Okafor",
+    "year": 2025,
+    "field": "climate science"
+  },
+  {
+    "id": "paper-11",
+    "title": "Gut Microbiome Signatures as Predictive Biomarkers for Immunotherapy Response",
+    "abstract": "We identify a consortium of 17 gut bacterial species whose relative abundance predicts response to immune checkpoint inhibitors with 89% accuracy. Prospective validation in a cohort of 420 melanoma patients confirms the predictive signature across anti-PD-1 and anti-CTLA-4 therapies. Fecal microbiota transplantation from responders to non-responders improved treatment outcomes in a randomized trial. These results establish the gut microbiome as a clinically actionable biomarker.",
+    "authors": "Nadia Kowalski, Benjamin Torres, Haruki Sato",
+    "year": 2024,
+    "field": "medicine"
+  },
+  {
+    "id": "paper-12",
+    "title": "Reinforcement Learning from Human Feedback at Scale: Alignment Stability",
+    "abstract": "We investigate the stability of alignment in large language models trained with reinforcement learning from human feedback across successive training rounds. Models exhibit alignment drift after approximately 10,000 feedback iterations, reverting to base model behaviors on adversarial prompts. We propose a regularization technique called anchor alignment that maintains stable behavior over 50,000 iterations. The method introduces less than 2% overhead in training compute.",
+    "authors": "Alex Petrov, Zara Ahmed, Michael Chang",
+    "year": 2025,
+    "field": "machine learning"
+  },
+  {
+    "id": "paper-13",
+    "title": "Trade Network Resilience and Supply Chain Disruptions Under Climate Shocks",
+    "abstract": "We model global trade networks as complex adaptive systems to quantify supply chain vulnerability to climate-induced disruptions. Simulation of extreme weather events at key production and logistics nodes reveals cascading failures that amplify initial shocks by a factor of 3.2 on average. Diversification of supplier networks reduces cascade magnitude but increases baseline costs by 8-15%. We identify critical chokepoints where targeted infrastructure investment yields the highest resilience returns.",
+    "authors": "Hannah Fischer, Ravi Desai, Lucia Morales",
+    "year": 2024,
+    "field": "economics"
+  },
+  {
+    "id": "paper-14",
+    "title": "Non-Invasive Brain-Computer Interfaces Using High-Density EEG Arrays",
+    "abstract": "We demonstrate a non-invasive brain-computer interface achieving 95% classification accuracy for 64-class motor imagery tasks using a 256-channel dry EEG system. A convolutional-recurrent neural network decoder processes signals in real time with latency below 50 milliseconds. User adaptation occurs within 15 minutes, compared to hours for prior systems. The technology enables continuous cursor control and text entry at rates exceeding 30 characters per minute.",
+    "authors": "Julia Bergmann, Omar Hassan, Yuna Kim",
+    "year": 2025,
+    "field": "medicine"
+  },
+  {
+    "id": "paper-15",
+    "title": "Sparse Mixture-of-Experts Models for Energy-Efficient Language Processing",
+    "abstract": "We present an architecture for sparse mixture-of-experts language models that reduces inference energy consumption by 74% while maintaining performance parity with dense models. Dynamic expert routing based on input complexity ensures that simple queries activate fewer parameters. Deployment on edge devices with limited compute budgets becomes feasible without quality degradation. Evaluation across 12 NLP benchmarks shows no statistically significant performance differences compared to dense baselines.",
+    "authors": "Daniel Reeves, Sakura Ito, Emmanuel Adeyemi",
+    "year": 2025,
+    "field": "machine learning"
+  }
+]
