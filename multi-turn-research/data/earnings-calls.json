@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ec-001",
+    "company": "Lumivox Technologies",
+    "quarter": "Q4 2024",
+    "date": "2025-01-28T16:00:00Z",
+    "content": "Revenue for Q4 came in at $2.1 billion, up 34% year-over-year, driven by strong demand for our cloud infrastructure products. Our enterprise segment grew 41% as large customers expanded their deployments. We expect Q1 2025 revenue between $2.2 and $2.3 billion, reflecting continued momentum in AI workloads. Gross margins improved to 72%, up from 68% in the prior year quarter.",
+    "speaker": "CEO"
+  },
+  {
+    "id": "ec-002",
+    "company": "Lumivox Technologies",
+    "quarter": "Q3 2024",
+    "date": "2024-10-30T16:00:00Z",
+    "content": "Q3 revenue reached $1.87 billion, exceeding the high end of our guidance range. Operating expenses were $620 million, reflecting increased R&D investment in our next-generation platform. Free cash flow was $480 million for the quarter. We signed 23 new enterprise deals worth over $1 million each, bringing our total large customer count to 312.",
+    "speaker": "CFO"
+  },
+  {
+    "id": "ec-003",
+    "company": "Greenfield Retail Group",
+    "quarter": "Q4 2024",
+    "date": "2025-02-04T14:00:00Z",
+    "content": "Same-store sales grew 6.2% in Q4, our strongest holiday quarter in five years. Total revenue was $8.4 billion with e-commerce representing 28% of total sales, up from 22% last year. We opened 45 new stores during the quarter and plan to open 60 more in fiscal 2025. Inventory levels are healthy at $3.1 billion, down 8% year-over-year on a per-store basis.",
+    "speaker": "CEO"
+  },
+  {
+    "id": "ec-004",
+    "company": "Greenfield Retail Group",
+    "quarter": "Q3 2024",
+    "date": "2024-11-12T14:00:00Z",
+    "content": "Q3 revenue was $7.1 billion with a gross margin of 38.5%. We saw strong back-to-school demand across apparel and home categories. Our loyalty program now has 42 million active members, up 15% from last year. We are investing $200 million in supply chain automation which we expect will reduce fulfillment costs by 12% over the next two years.",
+    "speaker": "CFO"
+  },
+  {
+    "id": "ec-005",
+    "company": "Meridian Health Systems",
+    "quarter": "Q4 2024",
+    "date": "2025-02-11T15:00:00Z",
+    "content": "Q4 revenue was $5.6 billion, reflecting 18% growth driven by our specialty pharmacy and telehealth divisions. Adjusted EBITDA margin expanded to 22.4%, up 180 basis points year-over-year. Patient volumes across our hospital network increased 9% while average revenue per patient rose 7%. We are reaffirming our 2025 full-year guidance of $24 to $25 billion in revenue.",
+    "speaker": "CEO"
+  },
+  {
+    "id": "ec-006",
+    "company": "Meridian Health Systems",
+    "quarter": "Q3 2024",
+    "date": "2024-11-05T15:00:00Z",
+    "content": "Telehealth visits grew 62% year-over-year to 4.8 million in Q3, making it our fastest-growing segment. Revenue for the quarter was $5.2 billion with operating income of $780 million. We completed the acquisition of CarePoint Clinics, adding 120 outpatient facilities to our network. Integration is progressing ahead of schedule and we expect $150 million in annual synergies by 2026.",
+    "speaker": "CFO"
+  },
+  {
+    "id": "ec-007",
+    "company": "Stratosphere AI",
+    "quarter": "Q4 2024",
+    "date": "2025-01-22T17:00:00Z",
+    "content": "Annual recurring revenue surpassed $800 million, growing 89% year-over-year. Q4 revenue was $220 million with a net revenue retention rate of 142%. We launched our enterprise copilot platform in October and already have 180 customers on it. Our model training costs decreased 35% due to infrastructure optimizations while performance benchmarks improved across all categories.",
+    "speaker": "CEO"
+  },
+  {
+    "id": "ec-008",
+    "company": "Stratosphere AI",
+    "quarter": "Q3 2024",
+    "date": "2024-10-24T17:00:00Z",
+    "content": "Q3 revenue was $185 million, up 76% year-over-year. We are still operating at a net loss of $42 million but expect to reach operating profitability by Q2 2025. Our sales pipeline grew to $1.2 billion, the largest in company history. Customer count reached 2,400 with average contract value increasing to $340,000 from $280,000 a year ago.",
+    "speaker": "CFO"
+  },
+  {
+    "id": "ec-009",
+    "company": "Crestline Manufacturing",
+    "quarter": "Q4 2024",
+    "date": "2025-02-06T13:00:00Z",
+    "content": "Q4 revenue was $3.8 billion, flat year-over-year as industrial demand softened in Europe and Asia. Domestic orders remained strong with a backlog of $6.2 billion. Gross margin was 31.4%, impacted by higher raw material costs. We returned $450 million to shareholders through dividends and buybacks during the quarter and expect moderate growth resuming in the second half of 2025.",
+    "speaker": "CEO"
+  },
+  {
+    "id": "ec-010",
+    "company": "Crestline Manufacturing",
+    "quarter": "Q3 2024",
+    "date": "2024-10-29T13:00:00Z",
+    "content": "Revenue for Q3 was $3.9 billion with adjusted EPS of $2.14, beating consensus by $0.08. Our automation and robotics division grew 22% and now represents 18% of total revenue. We secured a $500 million defense contract that will be recognized over the next three years. Capital expenditures were $310 million as we expanded our facilities in Texas and Ohio.",
+    "speaker": "CFO"
+  }
+]

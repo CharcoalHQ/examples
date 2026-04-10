@@ -1,0 +1,14 @@
+{
+  "name": "charcoal-multi-turn-research",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "setup": "tsx setup.ts",
+    "research": "tsx research.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}
