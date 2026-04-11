@@ -1,0 +1,11 @@
+{
+  "name": "@charcoal-examples/medical-research-assistant",
+  "private": true,
+  "scripts": {
+    "upload": "cd backend && pnpm upload",
+    "start": "cd backend && pnpm start",
+    "dev": "cd backend && pnpm dev",
+    "dev:frontend": "cd frontend && pnpm dev",
+    "build:frontend": "cd frontend && pnpm build"
+  }
+}
